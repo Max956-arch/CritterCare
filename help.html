@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Virtual Pet Simulator Help</title>
+
+    <script>
+        function showTip() {
+            alert("Remember to feed, play with, and clean your pet regularly!");
+        }
+
+        function showPetFact() {
+            document.getElementById("fact").innerHTML =
+                "Fun Fact: Happy pets stay healthier and have more energy!";
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            margin: 20px;
+        }
+
+        h1 {
+            color: navy;
+        }
+
+        button {
+            padding: 10px;
+            margin: 5px;
+        }
+
+        #fact {
+            margin-top: 15px;
+            font-weight: bold;
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Virtual Pet Simulator Help</h1>
+
+    <h2>How to Care for Your Pet</h2>
+
+    <ul>
+        <li><b>Feed</b> your pet when it is hungry.</li>
+        <li><b>Play</b> with your pet to increase happiness.</li>
+        <li><b>Bath</b> your pet to keep it clean.</li>
+        <li><b>Sleep</b> allows your pet to regain energy.</li>
+        <li>Watch the status bars to keep your pet healthy.</li>
+    </ul>
+
+    <button onclick="showTip()">Show Care Tip</button>
+
+    <button onclick="showPetFact()">Show Pet Fact</button>
+
+    <p id="fact"></p>
+
+</body>
+</html>
